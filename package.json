@@ -1,0 +1,16 @@
+{
+  "name": "tp4-cicd",
+  "version": "1.0.0",
+  "description": "TD 4 CI/CD : pipelines GitHub Actions, GitLab CI/CD et Jenkins pour un projet Node.js",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "lint": "eslint .",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "eslint": "^10.17.0",
+    "neostandard": "^0.14.2",
+    "vitest": "^5.1.2"
+  }
+}
